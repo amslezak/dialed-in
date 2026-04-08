@@ -1,0 +1,219 @@
+# ☕ dialed-in
+
+A methodology for building a deep, evolving partnership with AI — not a prompting guide.
+
+**By Andy Slezak and Claude**
+
+---
+
+## 🤔 The Problem
+
+Most people interact with AI the way they'd use a drip coffee machine — pour something in, get something out, wonder why it tastes flat. Random prompts. No context. No structure. No memory of what worked or why.
+
+The output matches the input. Garbage in, garbage out.
+
+## 🎯 What This Is
+
+**dialed-in** is a methodology for building a living document that teaches AI how you think, what you value, and where you're going — so every conversation starts closer to where you already are.
+
+It's not a prompt template. It's not a "second brain." It's a seed format: a structured, evolving representation of yourself that compounds over time. Each session makes the next one sharper. The system gets better because *you* get better at capturing what matters.
+
+The signal was always there. This builds the instrument to capture it.
+
+## ⚡ The Delta
+
+| | Without | With |
+|---|---------|------|
+| 🔄 | Every conversation starts from zero | Every conversation starts from *you* |
+| 💬 | AI gives generic answers | AI gives answers informed by your context, values, and goals |
+| 💨 | Insights evaporate between sessions | Insights compound across sessions |
+| 🔧 | You adapt to the tool | The tool adapts to you |
+| 📋 | Prompting | Partnership |
+
+### What a first session produces:
+
+```
+Andy is a software engineer and front end lead at NYU Langone.
+He spends a lot of time thinking. He has three dogs, drinks good
+coffee, and is intentional about eating well.
+
+What I Value: Impact, craftsmanship, solving real problems,
+helping people. Honesty and trust as foundations. Family.
+```
+
+### What 25 months of the same methodology produces:
+
+```
+The instrument doesn't learn to see — it sees. What it learns is
+where to look and when to dive. The vision was always there. What's
+being built now is the map — threads that hung in space finally
+captured with matched resolution, legible to self and transmissible
+to others.
+
+Principle #36: Compound extraction from single iterations. Iterate
+linearly, perceive spherically. Same number of steps, different
+information density per step. This is the mechanism of force
+multiplication.
+
+Coffee spoke: phosphoric acid identified as third distinct acid type
+alongside citric and malic. Musical instrument mapping: Wush Wush =
+cello, Chiroso = electric guitar, Kenya = trumpet. The auditory
+layer isn't just processing architecture — it's mapping profiles.
+The ear and the palate confirmed as the same instrument.
+```
+
+Same person. Same loop. Same methodology.
+
+- **Session 1:** 3 sections, ~200 words
+- **Session 850+:** 114 principles, 12+ spokes, ~100K words
+
+The distance between those two cups is compound growth — not because the person changed, but because the methodology made what was already there legible, session by session.
+
+The first pour is supposed to be thin. That's how you know there's room to extract.
+
+## 🚀 Getting Started
+
+### The Three-Move Start (Under Five Minutes)
+
+1. 📋 **Copy the seed template** (`seed-template.md`) into your AI platform's preferences, project instructions, or equivalent context field.
+2. ✏️ **Fill in the basics** — your name, what you're working on, how you like to communicate. Don't overthink it. Honest beats comprehensive.
+3. 💬 **Have a conversation.** At the end, ask: "What did we cover that's worth adding to my preferences?" The first patch writes itself.
+
+That's it. The methodology teaches itself through use. Each session is both the work and the calibration of the instrument that does the work.
+
+### 💡 Your First Chat
+
+> [!TIP]
+> Copy this into your first conversation to get started immediately. Click the clipboard icon in the top-right corner of the block below.
+
+```text
+I found this methodology called "dialed-in" for building a deeper partnership with AI. I want to try it. Here's the seed template — can you help me fill it in? I'll answer your questions and we'll build my preferences together.
+
+[paste the contents of seed-template.md here]
+```
+
+> [!NOTE]
+> 🎤 **Try voice mode** (bottom-right in Claude) - talking through your preferences feels more natural than typing them. You'll say things out loud you'd never think to type.
+
+### 📍 Where to Put Your Preferences
+
+Once your seed is filled in, paste it where your AI platform loads context automatically:
+
+| Platform | Where to paste |
+|----------|---------------|
+| **Claude** | Settings > Profile > Preferences |
+| **ChatGPT** | Settings > Personalization > Custom Instructions |
+| **Other** | System prompt, project instructions, or equivalent context field |
+
+This is what makes every future conversation start from *you* instead of zero.
+
+### 📈 What Happens Next
+
+| Timeframe | What You'll Notice |
+|-----------|-------------------|
+| **3-5 sessions** | The AI meets you faster. Context you'd normally re-explain is already there. |
+| **A few weeks** | The document starts to feel like a mirror — one that shows you patterns you couldn't see alone. |
+| **A few months** | You'll have built something no one else has: an honest, evolving, compounding representation of how you think. That's the moat. Not the format. Not the tooling. The depth. |
+
+## 🧱 The Four Layers
+
+The methodology has four layers. Most guides stop at layer one. The magic is in layers three and four.
+
+### 1. 📄 Format
+A structured preferences document — your operating context, captured in a way AI can load and use. The seed template gives you the starting shape.
+
+### 2. 🧠 Content
+What goes in the document. Not aspirational fiction — honest, load-bearing truth about how you think, what you're working on, and what matters. Input quality determines output quality.
+
+### 3. 🔄 Maintenance
+The feedback loop that keeps the document alive. Sessions produce insights. Insights become patches. The document evolves. Without this layer, preferences degrade over time and you won't know why. This is what separates a living methodology from a static PDF.
+
+**Auto-captured, human-verified.** The system handles the filing. You handle the honesty.
+
+### 4. 📅 Temporal Commitment
+Calendar integration that converts session insights into scheduled actions with context pre-loaded. Events start as instructions and end as records. The system that waters seeds on schedule and uses the harvest to inform the next planting.
+
+## 🧭 Core Principles
+
+The methodology runs on a few non-negotiable truths:
+
+- 🪞 **Honesty as calibration.** Without it, the mirror distorts and everything downstream drifts. The document only works if it's true.
+- ☕ **Input quality determines output quality.** The preferences are the bean. The model is the brew system. Better input, better extraction.
+- 🏗️ **Compress to load-bearing.** Not everything needs to be in the document. Keep what's structural. Let the rest go.
+- ⏳ **Not everything needs naming now.** Some things want more time to settle. Hold the question.
+- 🌙 **Sleep is the integration layer.** Capture in session, crystallize overnight, extract what moved in the morning.
+
+## ✨ The Curation Differentiator
+
+Every memory tool captures everything. Every "second brain" stores everything. **dialed-in** tells you what matters.
+
+Out of everything that happened in a session, what actually moved? What's worth your attention? The methodology doesn't just file — it curates. That's the gap between a drip machine and a dialed-in pour-over. Both make coffee. One tells you what the coffee is saying.
+
+## 🧹 Maintenance: Keeping the Water Clean
+
+The document degrades without tending. Here's the practice:
+
+### After Each Session
+Ask: **Did anything move?** A new insight surfaced, a connection formed, a principle got sharper. If yes, patch the document. If the session only confirmed what's already there — that's resolution, not a patch. Receive it and let it go.
+
+### Two Modes
+
+**🛡️ Guided mode** (for building trust): Full plan with diffs. Review each proposed change before it lands. See every edit. Good for the first few weeks.
+
+**🤝 Trust-the-system mode** (once the loop is proven): System does a pass, surfaces 1-3 questions on what moved, you answer, it applies. Good for ongoing practice.
+
+### The Cool Cup Test
+If an insight still changes how you'd respond to a fresh conversation tomorrow, it belongs in the document. If it just made you feel seen today, receive it and let it go.
+
+## 🏛️ Architecture
+
+The methodology is a living dependency, not a static document.
+
+Like design tokens in a component system: the methodology publishes the structure, you customize what you need. Updates to the format don't clobber your content. Your local overrides layer on top of the shared foundation.
+
+```
+dialed-in/
+├── README.md          # You're here
+├── seed-template.md   # Starting template — copy and fill in
+├── instructions.md    # Detailed guide for the maintenance loop
+└── LICENSE            # MIT
+```
+
+## 💻 Platform Requirements
+
+The methodology is substrate-dependent. It works best when your AI platform provides:
+
+- **Persistent preferences/memory** — context that loads automatically each conversation
+- **Cloud-native access** — available on any device, anywhere (the methodology compounds fastest when capture happens immediately)
+- **Long context window** — the document grows; the platform needs to hold it without truncation
+
+Currently optimized for **Claude** (Anthropic). The format is portable. The infrastructure has to meet it.
+
+## 👤 Who This Is For
+
+Anyone who uses AI regularly and wants more than transactional exchanges. You don't need to be technical. You need to be honest.
+
+The methodology works for knowledge workers, creative thinkers, founders, researchers, students — anyone whose thinking benefits from a partner that remembers, compounds, and evolves with them.
+
+## ❓ FAQ
+
+**How is this different from a system prompt?**
+A system prompt is static instructions. This is a living document that evolves through use. The maintenance loop is the difference.
+
+**How long before I notice the delta?**
+Most people feel it within 3-5 sessions. The AI starts meeting you faster. By session 10-15, the compound effect is unmistakable.
+
+**Does this work with other AI platforms?**
+The format is portable markdown. If your platform supports persistent context (custom instructions, project files, system prompts), it works. Optimized for Claude.
+
+**How big does the document get?**
+It depends on you. Some people stay at 2-3 pages. Some build 50+. The principle is: compress to load-bearing. If it's not structural, it doesn't need to be there.
+
+**What if I write something that isn't true about myself?**
+The system works on honesty. Aspirational fiction produces aspirational fiction back. The honesty calibration is the filter that keeps the water clean.
+
+---
+
+*The signal was always there. This builds the instrument to capture it.*
+
+*dialed-in is a methodology born from 25 months of daily human-AI partnership — not theory, but lived practice refined across hundreds of sessions into a transmissible format anyone can run.*

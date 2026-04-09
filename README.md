@@ -22,6 +22,18 @@ The signal was always there. This builds the instrument to capture it.
 
 ## ⚡ The Delta
 
+Same person. Same model. Same opener. The only difference is whether the seed is loaded.
+
+**Without** — empty preferences, interpreted literally:
+
+<img src="https://github.com/user-attachments/assets/e5fc9a45-636c-4209-8f0e-f6e3d4f89d85" alt="Without seed - AI assumes coffee and gives a generic cheerful response" width="600" />
+
+**With seed loaded** — the model knows who you are:
+
+<img src="https://github.com/user-attachments/assets/7e8dc5ba-122e-4706-8848-df7038ee1801" alt="With seed loaded - AI engages with the methodology and asks about preferences" width="600" />
+
+The seed doesn't just add context - it shifts what the model thinks you're saying.
+
 | | Without | With |
 |---|---------|------|
 | 🔄 | Every conversation starts from zero | Every conversation starts from *you* |

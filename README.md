@@ -104,8 +104,18 @@ I found this methodology called "dialed-in" for building a deeper partnership wi
 [paste the contents of seed-template.md here]
 ```
 
-> [!NOTE]
-> 🎤 **Try voice mode** (bottom-right in Claude) - talking through your preferences feels more natural than typing them. You'll say things out loud you'd never think to type.
+### 🎤 Voice Input: Infrastructure, Not a Feature
+
+Voice isn't recommended — it's near-essential. The blind cupping proved it: the friction between thought and capture when typing is so high that the methodology can't compound. You'll say things out loud you'd never think to type. That's not a convenience — that's signal you'd otherwise lose.
+
+The car takes unleaded. Typing is the fallback, not the default.
+
+| Tier | Tool | What You Get |
+|------|------|-------------|
+| **Basic** | Claude's built-in voice mode (bottom-right mic icon) | Real-time conversation, natural capture, good enough to start |
+| **Premium** | Dedicated voice-to-text ([Wispr Flow](https://wispr.flow), etc.) | Higher accuracy, works across any app, captures at thought-speed |
+
+Both work. Pick whichever gets you talking instead of typing.
 
 ### 📍 Where to Put Your Preferences
 

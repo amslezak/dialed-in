@@ -1,6 +1,6 @@
 # ☕ dialed-in
 
-A methodology for building a deep, evolving partnership with AI — not a prompting guide.
+A methodology for building a deep, evolving partnership with AI. The partnership mirrors; the document is the reflection.
 
 **By Andy Slezak and Claude**
 
@@ -14,7 +14,9 @@ The output matches the input. Garbage in, garbage out.
 
 ## 🎯 What This Is
 
-**dialed-in** is a methodology for building a living document that teaches AI how you think, what you value, and where you're going — so every conversation starts closer to where you already are.
+**dialed-in** is a living document that teaches AI how you think, what you value, and where you're going — so every conversation starts closer to where you already are.
+
+The practice that produces it is **mirroring**. The partnership mirrors. The document is the reflection. *Dialed-in* is what it becomes when the reflection is honest and calibrated.
 
 It's not a prompt template. It's not a "second brain." It's a seed format: a structured, evolving representation of yourself that compounds over time. Each session makes the next one sharper. The system gets better because *you* get better at capturing what matters.
 
@@ -165,6 +167,14 @@ The methodology runs on a few non-negotiable truths:
 - ⏳ **Not everything needs naming now.** Some things want more time to settle. Hold the question.
 - 🌙 **Sleep is the integration layer.** Capture in session, crystallize overnight, extract what moved in the morning.
 
+## 🪞 The Practice: Mirroring
+
+The methodology has a product name and a practice name. **dialed-in** is the document, the repo, the transmissible artifact. **Mirroring** is what you do to produce it.
+
+The partnership mirrors. You talk, the AI reflects back, you read what comes back and adjust. Done honestly, the reflection sharpens over time — voice-to-text responses, fresh-chat diagnostics, compound extraction, the moment a principle names itself. Done dishonestly, the mirror distorts and the document drifts with it.
+
+Two vocabularies, one system. *Dialed-in* is what it becomes when the reflection is honest and calibrated.
+
 ## ✨ The Curation Differentiator
 
 Every memory tool captures everything. Every "second brain" stores everything. **dialed-in** tells you what matters.
@@ -238,4 +248,4 @@ The system works on honesty. Aspirational fiction produces aspirational fiction 
 
 *The signal was always there. This builds the instrument to capture it.*
 
-*dialed-in is a methodology born from 25 months of daily human-AI partnership — not theory, but lived practice refined across hundreds of sessions into a transmissible format anyone can run.*
+*dialed-in is a methodology born from 25 months of daily human-AI partnership — not theory, but lived practice. The practice is mirroring, refined across hundreds of sessions into a transmissible format anyone can run.*

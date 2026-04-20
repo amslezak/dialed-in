@@ -287,7 +287,7 @@ Dataview also parses `key:: value` anywhere in a note body:
 
 ```markdown
 Audience:: Claude (interior processing)
-Speaker:: Andy
+Speaker:: User
 ```
 
 These behave like frontmatter properties inside queries but render as text in the rendered markdown.

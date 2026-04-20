@@ -255,7 +255,7 @@ Every quote has an audience. There are exactly three categories, and they do not
 2. **spoken-to-Claude** - interior processing. The speaker said these words only to Claude during a session, thinking or feeling about a person, situation, or pattern. Real data, but not relational data. What the speaker thinks about X is distinct from what the speaker said to X.
 3. **spoken-to-third-party** - witness or reflection with another partner (a friend, sibling, colleague who isn't the subject of the quote). Real exchange, but with a third party, not the subject.
 
-For audience 3, name the third party inline: `spoken-to-third-party: Dan`.
+For audience 3, name the third party inline: `spoken-to-third-party: [name]`.
 
 ### 6.2 Why audience is human-confirmed, not inferred
 

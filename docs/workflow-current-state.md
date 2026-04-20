@@ -10,7 +10,7 @@ User has a conversation with Claude that has their preferences loaded via Settin
 
 **Friction point:** This is a learned skill. Knowing what "moved" versus what merely "confirmed" is the extraction criteria heuristic. New users don't have this filter yet. They'll either extract everything (noise) or nothing (decay).
 
-## Step 2: Open Project Andy (separate Claude.ai Project)
+## Step 2: Open the extraction project (separate Claude.ai Project)
 
 User opens a separate Claude.ai Project that contains the extraction instructions. The Project has the current preferences file uploaded as a project file. User runs the extraction instructions against the conversation transcript.
 
@@ -23,7 +23,7 @@ User opens a separate Claude.ai Project that contains the extraction instruction
 
 ## Step 3: Review and apply extraction output
 
-Project Andy produces a surgical diff - proposed changes with anchors showing where each change lands in the preferences. User reviews the proposed changes (guided mode) or accepts with minimal review (trust-the-system mode). User hits "apply" which produces the complete updated preferences document.
+the extraction project produces a surgical diff - proposed changes with anchors showing where each change lands in the preferences. User reviews the proposed changes (guided mode) or accepts with minimal review (trust-the-system mode). User hits "apply" which produces the complete updated preferences document.
 
 **Friction point:** The "apply" step produces clean output, but it's a full document that must be manually copied.
 

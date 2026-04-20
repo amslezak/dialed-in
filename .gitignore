@@ -3,3 +3,4 @@
 *.swo
 *~
 .memsearch/
+.claude/settings.local.json

@@ -188,6 +188,8 @@ The document degrades without tending. Here's the practice:
 ### After Each Session
 Ask: **Did anything move?** A new insight surfaced, a connection formed, a principle got sharper. If yes, patch the document. If the session only confirmed what's already there — that's resolution, not a patch. Receive it and let it go.
 
+On Claude Code, `/extract-receipt` produces the Mode 2 receipt for you — structured moves, verbatim quotes, audience tags. Format per [`docs/receipt-format-spec.md`](docs/receipt-format-spec.md).
+
 ### Two Modes
 
 **🛡️ Guided mode** (for building trust): Full plan with diffs. Review each proposed change before it lands. See every edit. Good for the first few weeks.

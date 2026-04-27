@@ -54,11 +54,21 @@ Refusing to inflate is the point. Fewer high-signal receipts beats more low-sign
    - `spoken-to-Claude` - interior processing, said only to Claude during the session
    - `spoken-to-third-party: [name]` - witness or reflection with a non-subject partner
 
+   **Session-type derives from speakers.** If the speaker list contains anyone beyond User + Claude (a colleague, friend, family member, work meeting attendee, etc.), set `session-type: multi-party` in the frontmatter. Otherwise set `session-type: single-party`. Multi-party sessions have all three audience categories live; single-party sessions never use `spoken-to-person` because no other person was present.
+
 5. **Flag ambiguous audiences.** Per spec §6.2, audience cannot be reliably inferred from conversational context, especially for quotes about people who weren't in the session. Draft your best inference, but surface every ambiguous case to the user (step 7 below).
 
 ## Render the receipt
 
 Produce the receipt inside a fenced markdown block so the user can copy it cleanly. Use the exact structure below - no other sections. Frontmatter keys and body structure are defined by spec §§3.2-3.3.
+
+**Attribution-strength field (per quote, required).** Every quote carries one of three values recording how the wording was captured:
+
+- `verbatim` - exact words. Voice transcripts, direct paste from the conversation, words read off the screen.
+- `paraphrased` - Claude's compression of what was said mid-conversation, close to the original but not exact.
+- `reconstructed` - Claude filled in plausible wording from context where the exact words were not captured. Highest fidelity risk - the verdict step needs to know.
+
+For structural moves where Quote is `N/A - structural`, set Attribution-strength to `N/A` as well.
 
 ````markdown
 ---
@@ -68,6 +78,7 @@ session-start: "[INJECTED TIME, e.g. 20:05]"
 session-duration-minutes: [your estimate from session length]
 trigger: /extract-receipt
 substrate: claude-code
+session-type: [single-party | multi-party]
 moves-count: [N matching the number of moves below]
 speakers:
   - [each unique speaker, one per line]
@@ -93,6 +104,7 @@ tags:
 - **Speaker:** [name]
 - **Audience:** [spoken-to-person | spoken-to-Claude | spoken-to-third-party: [name]]
 - **Context:** [what was being discussed when the quote was produced]
+- **Attribution-strength:** [verbatim | paraphrased | reconstructed]
 
 ### Move 2: [short label]
 [...same shape...]

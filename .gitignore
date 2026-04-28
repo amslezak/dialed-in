@@ -4,3 +4,5 @@
 *~
 .memsearch/
 .claude/settings.local.json
+dist/
+skills/*.zip

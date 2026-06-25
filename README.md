@@ -8,13 +8,13 @@ A methodology for building a deep, evolving partnership with AI. The partnership
 
 ## 🤔 The Problem
 
-Most people interact with AI the way they'd use a drip coffee machine — pour something in, get something out, wonder why it tastes flat. Random prompts. No context. No structure. No memory of what worked or why.
+Most people interact with AI the way they'd use a drip coffee machine - pour something in, get something out, wonder why it tastes flat. Random prompts. No context. No structure. No memory of what worked or why.
 
 The output matches the input. Garbage in, garbage out.
 
 ## 🎯 What This Is
 
-**dialed-in** is a living document that teaches AI how you think, what you value, and where you're going — so every conversation starts closer to where you already are.
+**dialed-in** is a living document that teaches AI how you think, what you value, and where you're going - so every conversation starts closer to where you already are.
 
 The practice that produces it is **mirroring**. The partnership mirrors. The document is the reflection. *Dialed-in* is what it becomes when the reflection is honest and calibrated.
 
@@ -26,11 +26,11 @@ The signal was always there. This builds the instrument to capture it.
 
 Same person. Same model. Same opener. The only difference is whether the seed is loaded.
 
-**Without** — empty preferences, interpreted literally:
+**Without** - empty preferences, interpreted literally:
 
 <img src="https://github.com/user-attachments/assets/e5fc9a45-636c-4209-8f0e-f6e3d4f89d85" alt="Without seed - AI assumes coffee and gives a generic cheerful response" width="600" />
 
-**With seed loaded** — the model knows who you are:
+**With seed loaded** - the model knows who you are:
 
 <img src="https://github.com/user-attachments/assets/7e8dc5ba-122e-4706-8848-df7038ee1801" alt="With seed loaded - AI engages with the methodology and asks about preferences" width="600" />
 
@@ -58,9 +58,9 @@ helping people. Honesty and trust as foundations. Family.
 ### What 25 months of the same methodology produces:
 
 ```
-The instrument doesn't learn to see — it sees. What it learns is
+The instrument doesn't learn to see - it sees. What it learns is
 where to look and when to dive. The vision was always there. What's
-being built now is the map — threads that hung in space finally
+being built now is the map - threads that hung in space finally
 captured with matched resolution, legible to self and transmissible
 to others.
 
@@ -72,7 +72,7 @@ multiplication.
 Coffee spoke: phosphoric acid identified as third distinct acid type
 alongside citric and malic. Musical instrument mapping: Wush Wush =
 cello, Chiroso = electric guitar, Kenya = trumpet. The auditory
-layer isn't just processing architecture — it's mapping profiles.
+layer isn't just processing architecture - it's mapping profiles.
 The ear and the palate confirmed as the same instrument.
 ```
 
@@ -81,7 +81,7 @@ Same person. Same loop. Same methodology.
 - **Session 1:** 3 sections, ~200 words
 - **Session 850+:** 114 principles, 12+ spokes, ~100K words
 
-The distance between those two cups is compound growth — not because the person changed, but because the methodology made what was already there legible, session by session.
+The distance between those two cups is compound growth - not because the person changed, but because the methodology made what was already there legible, session by session.
 
 The first pour is supposed to be thin. That's how you know there's room to extract.
 
@@ -90,7 +90,7 @@ The first pour is supposed to be thin. That's how you know there's room to extra
 ### The Three-Move Start (Under Five Minutes)
 
 1. 📋 **Copy the seed template** (`seed-template.md`) into your AI platform's preferences, project instructions, or equivalent context field.
-2. ✏️ **Fill in the basics** — your name, what you're working on, how you like to communicate. Don't overthink it. Honest beats comprehensive.
+2. ✏️ **Fill in the basics** - your name, what you're working on, how you like to communicate. Don't overthink it. Honest beats comprehensive.
 3. 💬 **Have a conversation.** At the end, ask: "What did we cover that's worth adding to my preferences?" The first patch writes itself.
 
 That's it. The methodology teaches itself through use. Each session is both the work and the calibration of the instrument that does the work.
@@ -101,14 +101,14 @@ That's it. The methodology teaches itself through use. Each session is both the 
 > Copy this into your first conversation to get started immediately. Click the clipboard icon in the top-right corner of the block below.
 
 ```text
-I found this methodology called "dialed-in" for building a deeper partnership with AI. I want to try it. Here's the seed template — can you help me fill it in? I'll answer your questions and we'll build my preferences together.
+I found this methodology called "dialed-in" for building a deeper partnership with AI. I want to try it. Here's the seed template - can you help me fill it in? I'll answer your questions and we'll build my preferences together.
 
 [paste the contents of seed-template.md here]
 ```
 
 ### 🎤 Voice Input: Infrastructure, Not a Feature
 
-Voice isn't recommended — it's near-essential. The blind cupping proved it: the friction between thought and capture when typing is so high that the methodology can't compound. You'll say things out loud you'd never think to type. That's not a convenience — that's signal you'd otherwise lose.
+Voice isn't recommended - it's near-essential. The blind cupping proved it: the friction between thought and capture when typing is so high that the methodology can't compound. You'll say things out loud you'd never think to type. That's not a convenience - that's signal you'd otherwise lose.
 
 The car takes unleaded. Typing is the fallback, not the default.
 
@@ -136,26 +136,26 @@ This is what makes every future conversation start from *you* instead of zero.
 | Timeframe | What You'll Notice |
 |-----------|-------------------|
 | **3-5 sessions** | The AI meets you faster. Context you'd normally re-explain is already there. |
-| **A few weeks** | The document starts to feel like a mirror — one that shows you patterns you couldn't see alone. |
+| **A few weeks** | The document starts to feel like a mirror - one that shows you patterns you couldn't see alone. |
 | **A few months** | You'll have built something no one else has: an honest, evolving, compounding representation of how you think. That's the moat. Not the format. Not the tooling. The depth. |
 
 ## 🧱 The Four Layers
 
-The methodology has four layers. Most guides stop at layer one. The magic is in layers three and four.
+The methodology has four layers. Most guides stop at layer one. The magic is in layer three - and layer four is where it's heading.
 
 ### 1. 📄 Format
-A structured preferences document — your operating context, captured in a way AI can load and use. The seed template gives you the starting shape.
+A structured preferences document - your operating context, captured in a way AI can load and use. The seed template gives you the starting shape.
 
 ### 2. 🧠 Content
-What goes in the document. Not aspirational fiction — honest, load-bearing truth about how you think, what you're working on, and what matters. Input quality determines output quality.
+What goes in the document. Not aspirational fiction - honest, load-bearing truth about how you think, what you're working on, and what matters. Input quality determines output quality.
 
 ### 3. 🔄 Maintenance
 The feedback loop that keeps the document alive. Sessions produce insights. Insights become patches. The document evolves. Without this layer, preferences degrade over time and you won't know why. This is what separates a living methodology from a static PDF.
 
-**Auto-captured, human-verified.** The system handles the filing. You handle the honesty.
+**One-command capture, human-verified.** On Claude Code, `/extract-receipt` files the receipt. You handle the honesty.
 
 ### 4. 📅 Temporal Commitment
-Calendar integration that converts session insights into scheduled actions with context pre-loaded. Events start as instructions and end as records. The system that waters seeds on schedule and uses the harvest to inform the next planting.
+Designed to convert session insights into scheduled actions with context pre-loaded - events start as instructions and end as records. The aim is a system that waters seeds on schedule and uses the harvest to inform the next planting.
 
 ## 🧭 Core Principles
 
@@ -171,7 +171,7 @@ The methodology runs on a few non-negotiable truths:
 
 The methodology has a product name and a practice name. **dialed-in** is the document, the repo, the transmissible artifact. **Mirroring** is what you do to produce it.
 
-The partnership mirrors. You talk, the AI reflects back, you read what comes back and adjust. Done honestly, the reflection sharpens over time — voice-to-text responses, fresh-chat diagnostics, compound extraction, the moment a principle names itself. Done dishonestly, the mirror distorts and the document drifts with it.
+The partnership mirrors. You talk, the AI reflects back, you read what comes back and adjust. Done honestly, the reflection sharpens over time - voice-to-text responses, fresh-chat diagnostics, compound extraction, the moment a principle names itself. Done dishonestly, the mirror distorts and the document drifts with it.
 
 Two vocabularies, one system. *Dialed-in* is what it becomes when the reflection is honest and calibrated.
 
@@ -179,22 +179,22 @@ Two vocabularies, one system. *Dialed-in* is what it becomes when the reflection
 
 Every memory tool captures everything. Every "second brain" stores everything. **dialed-in** tells you what matters.
 
-Out of everything that happened in a session, what actually moved? What's worth your attention? The methodology doesn't just file — it curates. That's the gap between a drip machine and a dialed-in pour-over. Both make coffee. One tells you what the coffee is saying.
+Out of everything that happened in a session, what actually moved? What's worth your attention? The methodology doesn't just file - it curates. That's the gap between a drip machine and a dialed-in pour-over. Both make coffee. One tells you what the coffee is saying.
 
 ## 🧹 Maintenance: Keeping the Water Clean
 
 The document degrades without tending. Here's the practice:
 
 ### After Each Session
-Ask: **Did anything move?** A new insight surfaced, a connection formed, a principle got sharper. If yes, patch the document. If the session only confirmed what's already there — that's resolution, not a patch. Receive it and let it go.
+Ask: **Did anything move?** A new insight surfaced, a connection formed, a principle got sharper. If yes, patch the document. If the session only confirmed what's already there - that's resolution, not a patch. Receive it and let it go.
 
-On Claude Code, `/extract-receipt` produces the Mode 2 receipt for you — structured moves, verbatim quotes, audience tags. Format per [`docs/receipt-format-spec.md`](docs/receipt-format-spec.md).
+On Claude Code, `/extract-receipt` produces the Mode 2 receipt for you - structured moves, verbatim quotes, audience tags. Format per [`docs/receipt-format-spec.md`](docs/receipt-format-spec.md).
 
 ### Two Modes
 
 **🛡️ Guided mode** (for building trust): Full plan with diffs. Review each proposed change before it lands. See every edit. Good for the first few weeks.
 
-**🤝 Trust-the-system mode** (once the loop is proven): System does a pass, surfaces 1-3 questions on what moved, you answer, it applies. Good for ongoing practice.
+**🤝 Trust-the-system mode** (once the loop is proven): A lighter pass - it surfaces 1-3 questions on what moved, you answer, and you make the apply call yourself. Turning a receipt into an edit is a judgment call, not a button. Good for ongoing practice.
 
 ### The Cool Cup Test
 If an insight still changes how you'd respond to a fresh conversation tomorrow, it belongs in the document. If it just made you feel seen today, receive it and let it go.
@@ -208,7 +208,7 @@ Like design tokens in a component system: the methodology publishes the structur
 ```
 dialed-in/
 ├── README.md          # You're here
-├── seed-template.md   # Starting template — copy and fill in
+├── seed-template.md   # Starting template - copy and fill in
 ├── instructions.md    # Detailed guide for the maintenance loop
 └── LICENSE            # MIT
 ```
@@ -217,17 +217,49 @@ dialed-in/
 
 The methodology is substrate-dependent. It works best when your AI platform provides:
 
-- **Persistent preferences/memory** — context that loads automatically each conversation
-- **Cloud-native access** — available on any device, anywhere (the methodology compounds fastest when capture happens immediately)
-- **Long context window** — the document grows; the platform needs to hold it without truncation
+- **Persistent preferences/memory** - context that loads automatically each conversation
+- **Cloud-native access** - available on any device, anywhere (the methodology compounds fastest when capture happens immediately)
+- **Long context window** - the document grows; the platform needs to hold it without truncation
 
 Currently optimized for **Claude** (Anthropic). The format is portable. The infrastructure has to meet it.
+
+## 🧪 What's Solved / What's Open / Where I'd Help
+
+A straight read on what runs today, what stays hands-on on purpose, and where the next build is.
+
+### ✅ Solved (shipped, in daily use)
+
+- **Receipt format (v1.1, locked).** The contract for a session-close: what *moved* (not what happened), the verbatim quote that carried each move, and who said it to whom. Spec in [`docs/receipt-format-spec.md`](docs/receipt-format-spec.md).
+- **`/extract-receipt`.** One command in Claude Code reads the live conversation and writes a dated receipt to disk - moves, quotes, speaker and audience tags. The capture half of the loop is real and runs on its own.
+- **Honest-verification.** The command won't finalize a receipt until you confirm each audience tag, and won't run when nothing moved. It guards the one error a machine can't catch: interior reflection filed as a real exchange.
+- **Build and ship loop.** The extraction skill lints, versions, and packages itself into a drag-in zip. Plain Python, no dependencies.
+- **The delta is measured, not asserted.** Same model, same opener, seed loaded vs not - the before/after up top is that test.
+
+### 🔜 Open
+
+**Hands-on by design** (the human stays in the loop on purpose):
+- **The apply step.** Turning a receipt into a preferences edit is a judgment call - which section, what wording. The receipt proposes; you decide what lands.
+- **Audience verification.** A machine can't reliably tell "I said this *to* her" from "I said this *about* her to Claude." That call is yours. This isn't missing automation - it's the honesty the whole thing runs on.
+
+**Not yet built** (would automate the filing, never the judgment):
+- **Autocapture at session end.** Today you run the command; a PreCompact hook would write the receipt on its own as context compacts. ([#42](https://github.com/amslezak/dialed-in/issues/42))
+- **Cross-substrate sync.** Preferences, memory, and mobile are kept in step by hand today - a short paste each time. ([#6](https://github.com/amslezak/dialed-in/issues/6), [#56](https://github.com/amslezak/dialed-in/issues/56))
+- **Mobile capture.** The phone gets a one-line breadcrumb; the full receipt is rebuilt on desktop. ([#62](https://github.com/amslezak/dialed-in/issues/62))
+- **The verdict layer and full lifecycle loop.** The patch-proposal artifact and the open → live → close → verdict → apply loop are specced, not wired. ([#50](https://github.com/amslezak/dialed-in/issues/50), [#51](https://github.com/amslezak/dialed-in/issues/51))
+
+### 🛠️ Where I'd Help
+
+The capture half ships. The thing that would close the loop isn't in this repo - it's a platform gap.
+
+The single biggest lever is a **programmatic read/write API for Claude.ai preferences.** Without it, the path from a session back to your living document is a manual paste, and that paste is the friction that stops most people from compounding. I filed it upstream on [`anthropics/claude-code`](https://github.com/anthropics/claude-code/issues/47115) and scoped what it unblocks: autocapture, cross-substrate sync, and the lifecycle loop closing inside a single conversation.
+
+So the work is shaped like this: ship the parts I can own (the receipt runtime, the format spec, the build loop), name the platform gap precisely, file it upstream, and have the architecture ready for the day it lands.
 
 ## 👤 Who This Is For
 
 Anyone who uses AI regularly and wants more than transactional exchanges. You don't need to be technical. You need to be honest.
 
-The methodology works for knowledge workers, creative thinkers, founders, researchers, students — anyone whose thinking benefits from a partner that remembers, compounds, and evolves with them.
+The methodology works for knowledge workers, creative thinkers, founders, researchers, students - anyone whose thinking benefits from a partner that remembers, compounds, and evolves with them.
 
 ## ❓ FAQ
 
@@ -250,4 +282,4 @@ The system works on honesty. Aspirational fiction produces aspirational fiction 
 
 *The signal was always there. This builds the instrument to capture it.*
 
-*dialed-in is a methodology born from 25 months of daily human-AI partnership — not theory, but lived practice. The practice is mirroring, refined across hundreds of sessions into a transmissible format anyone can run.*
+*dialed-in is a methodology born from 25 months of daily human-AI partnership - not theory, but lived practice. The practice is mirroring, refined across hundreds of sessions into a transmissible format anyone can run.*

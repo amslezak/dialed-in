@@ -1,7 +1,7 @@
 ---
 title: Receipt Format Specification
-status: locked-v1
-version: 1.0
+status: locked-v1.1
+version: 1.1
 shipped: 2026-04-20
 locks:
   - issue/12
@@ -100,6 +100,7 @@ session-start: "18:00"
 session-duration-minutes: 90
 trigger: extract              # extract | /extract | precompact-hook
 substrate: claude-ai          # claude-ai | claude-code | mobile
+session-type: single-party    # single-party | multi-party
 moves-count: 4
 speakers:
   - User
@@ -124,7 +125,8 @@ related:                      # backlinks to other receipts, principles, spokes
 
 Schema notes:
 
-- YAML property types follow Obsidian's conventions - see [`obsidian-markdown-spec.md` §2](./obsidian-markdown-spec.md#section-2-yaml-frontmatter-properties). `date` is a Date property. `session-duration-minutes` and `moves-count` are Numbers. `trigger` and `substrate` are constrained text values; treat as enums at write time even though YAML does not enforce them.
+- YAML property types follow Obsidian's conventions - see [`obsidian-markdown-spec.md` §2](./obsidian-markdown-spec.md#section-2-yaml-frontmatter-properties). `date` is a Date property. `session-duration-minutes` and `moves-count` are Numbers. `trigger`, `substrate`, and `session-type` are constrained text values; treat as enums at write time even though YAML does not enforce them.
+- `session-type` records whether the conversation was between Andy + Claude only (`single-party`) or included additional named participants (`multi-party`). The distinction matters for audience interpretation: in a single-party session the `spoken-to-person` audience tag never applies (no other person was present); in a multi-party session all three audience categories are live.
 - `tags` always includes `receipt` at minimum. Session-specific tags (e.g. `#attribution`, `#calibration`) are optional additions.
 - Internal links inside list properties must be quoted: `"[[Note name]]"`. See [`obsidian-markdown-spec.md` §2 Custom properties](./obsidian-markdown-spec.md#section-2-yaml-frontmatter-properties).
 - Nothing is nested. Obsidian properties don't support YAML mappings inside properties.
@@ -150,6 +152,7 @@ After frontmatter, the body has exactly these sections in order:
 - **Speaker:** [name]
 - **Audience:** [per §6.1]
 - **Context:** [what was being discussed when the quote was produced]
+- **Attribution-strength:** [per §5.5]
 
 ### Move 2: [...]
 
@@ -222,18 +225,19 @@ A move without a quote is a claim without a citation. The format refuses it by m
 - **Verbatim only.** No paraphrase. The quote is the exact words spoken or written. Attribution depends on this being true; see §6.2.
 - **No mid-sentence ellipsis.** Either quote the full sentence or a clean phrase boundary. Ellipsis breaks the fidelity contract. If the sentence is long, quote the phrase; don't excise the middle.
 
-### 5.3 Four required fields per quote
+### 5.3 Five required fields per quote
 
-Every quote block has exactly four fields, in this order:
+Every quote block has exactly five fields, in this order:
 
 ```markdown
 - **Quote:** "[exact words]"
 - **Speaker:** [name]
 - **Audience:** [per §6.1]
 - **Context:** [what was being discussed when the quote was produced]
+- **Attribution-strength:** [per §5.5]
 ```
 
-All four are required. Inferred fields are acceptable drafts only - the human confirms each one before the receipt is finalized (see §6.3).
+All five are required. Inferred fields are acceptable drafts only - the human confirms each one before the receipt is finalized (see §6.3).
 
 ### 5.4 Structural-move exception
 
@@ -242,6 +246,18 @@ Some moves are silent. You notice two things line up while re-reading. A primiti
 For these, set the Quote field to `N/A - structural`. Keep the other three fields. The Context field carries extra weight in this case - it names the reading, observation, or pattern that produced the move.
 
 Do not invent a quote to fill the slot. A fabricated quote is worse than an honest `N/A`.
+
+### 5.5 Attribution-strength
+
+Every quote carries an `Attribution-strength` field with one of three values, recording how the quote text was captured. The field exists so downstream consumers (Mode 3 patch generation, future verification tooling) know what evidence weight to assign each quote.
+
+- **`verbatim`** - exact words captured. Voice-to-text transcript, direct paste from the conversation, words read off the screen. Highest fidelity.
+- **`paraphrased`** - Claude's compression of what was said, close to the original wording but not exact. Use when the speaker said something across multiple sentences and Claude rendered it as a single phrase mid-conversation.
+- **`reconstructed`** - Claude filled in plausible wording from context where the exact words were not captured. Highest fidelity risk - the verdict step needs to know to weight these differently.
+
+For structural moves where the Quote field is `N/A - structural` (see §5.4), set `Attribution-strength` to `N/A` as well. The field is still required structurally; the value records that no quote was extracted.
+
+Verbatim is always the goal - see §5.2. Attribution-strength is the honest tracking mechanism for the cases where verbatim was not achievable. Reconstructed quotes are still extraction-worthy when the move was real; the tag exists so the receipt does not pretend reconstructed quotes have the same weight as verbatim ones.
 
 ---
 
@@ -444,6 +460,7 @@ session-start: "18:00"
 session-duration-minutes: 75
 trigger: extract
 substrate: claude-ai
+session-type: single-party
 moves-count: 3
 speakers:
   - User
@@ -476,6 +493,7 @@ Until this session, "wrong attribution" was treated as a single failure mode - w
 - **Speaker:** User
 - **Audience:** spoken-to-Claude
 - **Context:** Mid-session, reading v1.76 line by line, discovering that three quotes attributed to a conversation with a colleague were actually interior processing said only during prior Claude sessions.
+- **Attribution-strength:** verbatim
 
 ### Move 2: Human verification named as load-bearing, not ceremonial
 `sub-type:` principle-named
@@ -486,6 +504,7 @@ The prior framing was that audience confirmation was a polite user prompt - a qu
 - **Speaker:** User
 - **Audience:** spoken-to-Claude
 - **Context:** Discussion of whether the PreCompact hook (#42) could ever fully replace the human-confirmation step. Conclusion: no, and the reason is structural, not effort.
+- **Attribution-strength:** verbatim
 
 ### Move 3: Receipt spec gains the audience field
 `sub-type:` structural-connection
@@ -496,6 +515,7 @@ The receipt format spec (#12) was carrying Quote, Speaker, and Context as the th
 - **Speaker:** User
 - **Audience:** spoken-to-Claude
 - **Context:** Near end of session, connecting the re-read finding back to the open #12 spec work. The sentence is also the triggering quote for the next day's spec update.
+- **Attribution-strength:** verbatim
 
 ## Where this lands (proposed)
 - Coaching Principles section: new candidate principle ("interior processing is not relational exchange") - number to be assigned at patch time.
@@ -528,4 +548,5 @@ The human confirms. In this case the tag stood. The prompt is the mechanism that
 
 ## Version history
 
+- **1.1** - 2026-04-26. Added `attribution-strength` (per-quote enum: verbatim | paraphrased | reconstructed) and `session-type` (header field: single-party | multi-party) per [#12](https://github.com/amslezak/dialed-in/issues/12) v1.1 amendment. Aligns spec with `/extract-receipt` command — see [#54](https://github.com/amslezak/dialed-in/issues/54) for the determinism check that surfaced the drift.
 - **1.0** - 2026-04-20. Initial locked spec. Closes [#12](https://github.com/amslezak/dialed-in/issues/12), [#35](https://github.com/amslezak/dialed-in/issues/35). Sub-type taxonomy ships provisional; V1.1 locks taxonomy after 10-20 real receipts.

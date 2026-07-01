@@ -1,7 +1,11 @@
-.PHONY: help build lint watch bump-patch bump-minor bump-major clean
+.PHONY: help install sync-check build lint watch bump-patch bump-minor bump-major clean
 
 help:
-	@echo "dialed-in skill build targets:"
+	@echo "dialed-in targets:"
+	@echo "  make install                 Install vault + commands + skill locally (idempotent)"
+	@echo "  make sync-check              Diff working current.md vs live Desktop mirror (live.md)"
+	@echo ""
+	@echo "skill build targets:"
 	@echo "  make build [SKILL=name]      Lint and zip skills into dist/"
 	@echo "  make watch [SKILL=name]      Auto-rebuild on file save (stdlib polling)"
 	@echo "  make lint [SKILL=name]       Lint frontmatter and VERSION only"
@@ -29,6 +33,12 @@ bump-minor:
 
 bump-major:
 	@python3 scripts/bump-version.py $(SKILL) major
+
+install:
+	@bash install.sh
+
+sync-check:
+	@bash scripts/sync-check.sh
 
 clean:
 	@rm -rf dist

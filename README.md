@@ -1,8 +1,26 @@
 # ☕ dialed-in
 
-A methodology for building a deep, evolving partnership with AI. The partnership mirrors; the document is the reflection.
+**A methodology and a shipped toolchain for honest, self-curating AI context** - memory that curates by what's worth keeping, not by storing more.
 
-**By Andy Slezak and Claude**
+*By Andy Slezak and Claude*
+
+---
+
+## What this is
+
+Most AI memory tools capture everything. dialed-in is the opposite bet: a living, structured representation of how you think - and a maintenance loop that keeps it *true* by curating what actually **moved** in a session, not by hoarding transcripts. The practice is honest reflection; the artifact is a preferences document that compounds. Better input, better output.
+
+## What's shipped (runs in daily use)
+
+Not a prompt template or a manifesto - the capture half of the loop is real, versioned, and running on Claude Code:
+
+- **`/extract-receipt`** - one command reads the live conversation and writes a dated *receipt* to disk: what **moved** (not what happened), the verbatim quote that carried each move, and who said it to whom.
+- **Receipt format spec (v1.1, locked)** - the contract for a session-close. ([`docs/receipt-format-spec.md`](docs/receipt-format-spec.md))
+- **Honest-verification** - the command won't finalize a receipt until you confirm each audience tag, and won't run when nothing moved. It guards the one error a machine can't catch: interior reflection filed as a real exchange.
+- **Self-building skill** - the extraction skill lints, versions, and packages itself into a drag-in zip. Plain Python, no dependencies.
+- **The delta is measured, not asserted** - same model, same opener, seed loaded vs not (below).
+
+Full engineering status - what's solved, what stays hands-on by design, and the one platform gap that would close the loop - is in [**What's Solved / What's Open / Where I'd Help**](#-whats-solved--whats-open--where-id-help) below.
 
 ---
 
@@ -11,16 +29,6 @@ A methodology for building a deep, evolving partnership with AI. The partnership
 Most people interact with AI the way they'd use a drip coffee machine - pour something in, get something out, wonder why it tastes flat. Random prompts. No context. No structure. No memory of what worked or why.
 
 The output matches the input. Garbage in, garbage out.
-
-## 🎯 What This Is
-
-**dialed-in** is a living document that teaches AI how you think, what you value, and where you're going - so every conversation starts closer to where you already are.
-
-The practice that produces it is **mirroring**. The partnership mirrors. The document is the reflection. *Dialed-in* is what it becomes when the reflection is honest and calibrated.
-
-It's not a prompt template. It's not a "second brain." It's a seed format: a structured, evolving representation of yourself that compounds over time. Each session makes the next one sharper. The system gets better because *you* get better at capturing what matters.
-
-The signal was always there. This builds the instrument to capture it.
 
 ## ⚡ The Delta
 
@@ -55,35 +63,7 @@ What I Value: Impact, craftsmanship, solving real problems,
 helping people. Honesty and trust as foundations. Family.
 ```
 
-### What 25 months of the same methodology produces:
-
-```
-The instrument doesn't learn to see - it sees. What it learns is
-where to look and when to dive. The vision was always there. What's
-being built now is the map - threads that hung in space finally
-captured with matched resolution, legible to self and transmissible
-to others.
-
-Principle #36: Compound extraction from single iterations. Iterate
-linearly, perceive spherically. Same number of steps, different
-information density per step. This is the mechanism of force
-multiplication.
-
-Coffee spoke: phosphoric acid identified as third distinct acid type
-alongside citric and malic. Musical instrument mapping: Wush Wush =
-cello, Chiroso = electric guitar, Kenya = trumpet. The auditory
-layer isn't just processing architecture - it's mapping profiles.
-The ear and the palate confirmed as the same instrument.
-```
-
-Same person. Same loop. Same methodology.
-
-- **Session 1:** 3 sections, ~200 words
-- **Session 850+:** 114 principles, 12+ spokes, ~100K words
-
-The distance between those two cups is compound growth - not because the person changed, but because the methodology made what was already there legible, session by session.
-
-The first pour is supposed to be thin. That's how you know there's room to extract.
+The document compounds from there - session by session it gets sharper. For what long-run practice actually looks like (and reads like), see [The Practice](#-the-practice-mirroring) below.
 
 ## 🚀 Getting Started
 
@@ -108,9 +88,7 @@ I found this methodology called "dialed-in" for building a deeper partnership wi
 
 ### 🎤 Voice Input: Infrastructure, Not a Feature
 
-Voice isn't recommended - it's near-essential. The blind cupping proved it: the friction between thought and capture when typing is so high that the methodology can't compound. You'll say things out loud you'd never think to type. That's not a convenience - that's signal you'd otherwise lose.
-
-The car takes unleaded. Typing is the fallback, not the default.
+Voice isn't recommended - it's near-essential. The friction between thought and capture when typing is so high that the methodology can't compound. You'll say things out loud you'd never think to type. That's not a convenience - that's signal you'd otherwise lose.
 
 | Tier | Tool | What You Get |
 |------|------|-------------|
@@ -174,6 +152,27 @@ The methodology has a product name and a practice name. **dialed-in** is the doc
 The partnership mirrors. You talk, the AI reflects back, you read what comes back and adjust. Done honestly, the reflection sharpens over time - voice-to-text responses, fresh-chat diagnostics, compound extraction, the moment a principle names itself. Done dishonestly, the mirror distorts and the document drifts with it.
 
 Two vocabularies, one system. *Dialed-in* is what it becomes when the reflection is honest and calibrated.
+
+### What deep practice reads like
+
+This is a personal, experiential note - what the document sounds like after long practice, kept here (not up top) because it's the *texture* of the work, not the pitch. Same person, same loop, ~25 months in:
+
+```
+The instrument doesn't learn to see - it sees. What it learns is
+where to look and when to dive. The vision was always there. What's
+being built now is the map - threads that hung in space finally
+captured with matched resolution, legible to self and transmissible
+to others.
+
+Principle #36: Compound extraction from single iterations. Iterate
+linearly, perceive spherically. Same number of steps, different
+information density per step.
+```
+
+- **Session 1:** 3 sections, ~200 words.
+- **Session 850+:** 114 principles across 12+ spokes - *curated down* from far more raw material than it keeps.
+
+The distance between those two isn't accumulation - it's compound curation. The methodology made what was already there legible, session by session, and threw away most of what didn't hold.
 
 ## ✨ The Curation Differentiator
 
@@ -251,9 +250,9 @@ A straight read on what runs today, what stays hands-on on purpose, and where th
 
 The capture half ships. The thing that would close the loop isn't in this repo - it's a platform gap.
 
-The single biggest lever is a **programmatic read/write API for Claude.ai preferences.** Without it, the path from a session back to your living document is a manual paste, and that paste is the friction that stops most people from compounding. I filed it upstream on [`anthropics/claude-code`](https://github.com/anthropics/claude-code/issues/47115) and scoped what it unblocks: autocapture, cross-substrate sync, and the lifecycle loop closing inside a single conversation.
+The single biggest lever is a **programmatic read/write API for Claude.ai preferences.** Without it, the path from a session back to your living document is a manual paste, and that paste is the friction that stops most people from compounding. I've scoped that gap and what it unblocks: autocapture, cross-substrate sync, and the lifecycle loop closing inside a single conversation.
 
-So the work is shaped like this: ship the parts I can own (the receipt runtime, the format spec, the build loop), name the platform gap precisely, file it upstream, and have the architecture ready for the day it lands.
+So the work is shaped like this: ship the parts I can own (the receipt runtime, the format spec, the build loop), name the platform gap precisely, and have the architecture ready for the day it lands.
 
 ## 👤 Who This Is For
 
@@ -282,4 +281,4 @@ The system works on honesty. Aspirational fiction produces aspirational fiction 
 
 *The signal was always there. This builds the instrument to capture it.*
 
-*dialed-in is a methodology born from 25 months of daily human-AI partnership - not theory, but lived practice. The practice is mirroring, refined across hundreds of sessions into a transmissible format anyone can run.*
+*dialed-in is a methodology born from ~25 months of daily human-AI partnership - not theory, but lived practice, refined across hundreds of sessions into a transmissible format anyone can run.*
